@@ -1,0 +1,6 @@
+username,password,message,positive
+demo_user,lGd91Iy9Cq9yDDbjFQhrjw==,"Welcome, demo_user",Y
+qa_user,lGd91Iy9Cq9yDDbjFQhrjw==,"Welcome, qa_user",Y
+demo_user,4nvbrPglk7k=,Invalid username or password.,N
+locked_user,lGd91Iy9Cq9yDDbjFQhrjw==,Your account is locked. Ask the trainer to reset the lab data.,N
+,lGd91Iy9Cq9yDDbjFQhrjw==,Enter your username and password.,N

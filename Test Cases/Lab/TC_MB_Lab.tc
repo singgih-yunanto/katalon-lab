@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Module 4 lab reference solution. Preset "Mobile lab": 5 s start, 3 s product list, location prompt, cart kept. Ends with the cross-layer check: the order placed on the phone is in GET /orders?status=paid.</description>
+   <name>TC_MB_Lab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e96275e6-d39e-5424-8d17-6f3fdaeb6f74</testCaseGuid>
+</TestCaseEntity>

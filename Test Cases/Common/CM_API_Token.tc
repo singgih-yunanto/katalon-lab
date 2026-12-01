@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in through the API and stores the bearer token in GlobalVariable.token (slide 11 setup test).</description>
+   <name>CM_API_Token</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c5d1ae10-01c9-5525-a1b6-0dd151789147</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f362be1c-3045-59d6-9eaa-ae043efac4ec</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>83a04dc4-10ca-51ba-a4f6-75fbb4f16a8c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>GlobalVariable.username</defaultValue>
+      <description></description>
+      <id>f362be1c-3045-59d6-9eaa-ae043efac4ec</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'Lab@2026'</defaultValue>
+      <description></description>
+      <id>83a04dc4-10ca-51ba-a4f6-75fbb4f16a8c</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

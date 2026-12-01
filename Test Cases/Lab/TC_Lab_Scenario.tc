@@ -1,9 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Day 1 slide 22 reference solution. Preset "Lab scenario". Literal values, as built on Day 1; refactored on Day 2.</description>
+   <description>Day 2 slide 19 exercise, done: the Day 1 lab refactored. Login through the custom keyword, URLs from the profile, search term and product as variables (bound to DF_Search in Web/TS_Web_Lab_Data). Works with or without preset "Lab scenario".</description>
    <name>TC_Lab_Scenario</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>8fa738ff-311a-53c9-babd-10597ff9169c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>618b9069-85fd-5366-9947-1cf1a7206788</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>01a251c2-bbe0-5acc-a945-fea2c40f9fab</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'laptop'</defaultValue>
+      <description></description>
+      <id>618b9069-85fd-5366-9947-1cf1a7206788</id>
+      <masked>false</masked>
+      <name>term</name>
+   </variable>
+   <variable>
+      <defaultValue>'Laptop Pro 14'</defaultValue>
+      <description></description>
+      <id>01a251c2-bbe0-5acc-a945-fea2c40f9fab</id>
+      <masked>false</masked>
+      <name>product</name>
+   </variable>
 </TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 8, all fixes in: reads the badge first (the cart lives on the server), scrolls to the off-screen Webcam row, waits for the badge to go up by one.</description>
+   <name>TC_MB_Add_To_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31cf6a7e-11ec-524e-aaa1-874fce8c4f39</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>33b4084a-9dfb-526a-86ca-7ad5208ca3de</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>33b4084a-9dfb-526a-86ca-7ad5208ca3de</id>
+      <masked>false</masked>
+      <name>closeApp</name>
+   </variable>
+</TestCaseEntity>

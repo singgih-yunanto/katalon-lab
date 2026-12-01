@@ -20,19 +20,15 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
-WebUI.navigateToUrl('http://localhost:8080/login')
+CustomKeywords.'common.Auth.loginAs'(GlobalVariable.username, GlobalVariable.password)
 
-WebUI.setText(findTestObject('Web/Login/txt_username'), 'demo_user')
-
-WebUI.setEncryptedText(findTestObject('Web/Login/txt_password'), 'lGd91Iy9Cq9yDDbjFQhrjw==')
-
-WebUI.click(findTestObject('Web/Login/btn_login'))
+WebUI.waitForElementVisible(findTestObject('Web/Home/lbl_welcome'), 15)
 
 if (WebUI.verifyElementPresent(findTestObject('Web/Home/pnl_promo'), 3, FailureHandling.OPTIONAL)) {
     WebUI.click(findTestObject('Web/Home/btn_close_promo'))
 }
 
-WebUI.setText(findTestObject('Web/Home/txt_search'), 'laptop')
+WebUI.setText(findTestObject('Web/Home/txt_search'), term)
 
 WebUI.click(findTestObject('Web/Home/btn_search'))
 
@@ -46,13 +42,16 @@ assert ready : 'Add to cart never became clickable'
 
 WebUI.click(findTestObject('Web/Search/btn_add'))
 
-WebUI.click(findTestObject('Web/Search/btn_confirm_add'))
+// the confirm modal only appears with preset Lab scenario
+if (WebUI.waitForElementVisible(findTestObject('Web/Search/btn_confirm_add'), 3)) {
+    WebUI.click(findTestObject('Web/Search/btn_confirm_add'))
+}
 
 WebUI.waitForElementVisible(findTestObject('Web/Header/lbl_cart_count_is', [('count') : String.valueOf(Integer.parseInt(countBefore) + 1)]), 15)
 
-WebUI.navigateToUrl('http://localhost:8080/cart')
+WebUI.navigateToUrl(GlobalVariable.baseUrl + '/cart')
 
-WebUI.verifyElementPresent(findTestObject('Web/Cart/lbl_item_name_is', [('name') : 'Laptop Pro 14']), 10)
+WebUI.verifyElementPresent(findTestObject('Web/Cart/lbl_item_name_is', [('name') : product]), 10)
 
 def digits = { it.replaceAll(/\D/, '') as BigDecimal }
 
@@ -89,7 +88,7 @@ orderNumber = WebUI.getText(findTestObject('Web/Confirmation/lbl_order_number'))
 
 WebUI.verifyMatch(orderNumber, 'ORD-\\d{8}-\\d{4}', true)
 
-WebUI.navigateToUrl('http://localhost:8080/orders')
+WebUI.navigateToUrl(GlobalVariable.baseUrl + '/orders')
 
 WebUI.verifyElementText(findTestObject('Web/Orders/lbl_status'), 'Paid')
 

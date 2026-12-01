@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 13: create 201, read 200, update 200, delete 204 in finally, so a failure in the middle leaves no order behind.</description>
+   <name>TC_API_Chain</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>21e114ef-a32d-5b87-9195-241f2671dd54</testCaseGuid>
+</TestCaseEntity>

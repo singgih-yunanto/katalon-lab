@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 14: one block per row, each checks the status AND the error field. Creates its own order for the 403 row and deletes it at the end. includeExpired = true adds the expired-token row (preset Short-lived API tokens, waits 35 s).</description>
+   <name>TC_API_Negative</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a4f0ae0f-b36d-575e-a765-7a496b52ddff</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b1d2ae89-8dc1-5716-8e5d-31503b9e0752</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>false</defaultValue>
+      <description></description>
+      <id>b1d2ae89-8dc1-5716-8e5d-31503b9e0752</id>
+      <masked>false</masked>
+      <name>includeExpired</name>
+   </variable>
+</TestCaseEntity>

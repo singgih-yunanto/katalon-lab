@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 6: which locator survives a release. Clean: all four found. Preset Mobile: login redesign: only btn_login (accessibility ID).</description>
+   <name>TC_MB_Locators</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0861ec65-3ac0-5dd4-8734-425c5b32a84d</testCaseGuid>
+</TestCaseEntity>

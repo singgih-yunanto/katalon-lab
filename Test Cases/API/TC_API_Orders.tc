@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slides 11 and 12: status code, a field, the schema and the business rule. Needs a paid order (run Web/TC_Checkout first). Preset API field renamed: the status passes, the schema check fails.</description>
+   <name>TC_API_Orders</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e1bd21c0-36f0-5ad8-8a1a-b51018f69e04</testCaseGuid>
+</TestCaseEntity>

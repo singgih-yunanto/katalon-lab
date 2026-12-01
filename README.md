@@ -1,6 +1,6 @@
 # katalon-lab
 
-Reference Katalon Studio 11.7.0 project for the course *Katalon Studio for Test Automation* (3-day Core Skills), at the end of Day 1 (web).
+Reference Katalon Studio 11.7.0 project for the course *Katalon Studio for Test Automation* (3-day Core Skills), at the end of Day 2 (web, mobile, API, data-driven, custom keyword).
 It runs against **Demo Shop 1.2.0** (`demo-shop.exe`, `http://localhost:8080`) and, from Day 2, the Demo Shop Android app
 (`C:\Training\demo-shop.apk`) on an emulator.
 
@@ -32,6 +32,7 @@ It runs against **Demo Shop 1.2.0** (`demo-shop.exe`, `http://localhost:8080`) a
 | `Common/CM_Login` | Opens the browser and logs in. With waitForHome = true (the default) it ends when the welcome label is visible; negative tests pass false and check the error themselves. |
 | `Common/CM_Search` | Searches for ${term} from the home page and waits for the results. Closes the promo panel if it appears. Call it after CM_Login. |
 | `Common/CM_Add_First_Item` | Adds the first laptop to the cart and waits until the request has finished. Call it after CM_Login. |
+| `Common/CM_API_Token` | Logs in through the API and stores the bearer token in GlobalVariable.token (slide 11 setup test). |
 | `Web/TC_Login` | Slides 9 to 11: log in and check the welcome text and the URL. Preset Clean. |
 | `Web/TC_Login_Wrong_Pass` | Wrong password shows the error. Preset Clean (with account lock off). |
 | `Web/TC_Login_Locked` | locked_user is always locked. Preset Clean. |
@@ -47,7 +48,7 @@ It runs against **Demo Shop 1.2.0** (`demo-shop.exe`, `http://localhost:8080`) a
 | `Web/Demos/TC_Login_Label` | Slide 14: relative to the label. Passes under every slide 14 preset. |
 | `Web/Demos/TC_Waits` | Slide 18: wait for ready before you act, and for the result after. Preset "Waits demo"; Reset lab data before every run. |
 | `Web/Demos/TC_Login_Spy` | Slide 21: the Spy object with Smart XPath alternatives. Preset "Release 2.0 ids", self-healing on (paid). |
-| `Lab/TC_Lab_Scenario` | Day 1 slide 22 reference solution. Preset "Lab scenario". Literal values, as built on Day 1; refactored on Day 2. |
+| `Lab/TC_Lab_Scenario` | Day 2 slide 19 exercise, done: the Day 1 lab refactored. Login through the custom keyword, URLs from the profile, search term and product as variables (bound to DF_Search in Web/TS_Web_Lab_Data). Works with or without preset "Lab scenario". |
 | `Clinic/TC_Clinic_01` | Clinic 01, passes about half the time (preset "Clinic 01: flaky"). Broken on purpose: fixed delay. |
 | `Clinic/TC_Clinic_02` | Clinic 02, not clickable (preset "Clinic 02: not clickable"). The overlay never clears: an app defect. |
 | `Clinic/TC_Clinic_03` | Clinic 03, wrong element (preset "Clinic 03: wrong element"). Broken on purpose: styling class. |
@@ -57,11 +58,25 @@ It runs against **Demo Shop 1.2.0** (`demo-shop.exe`, `http://localhost:8080`) a
 | `Clinic/Solutions/TC_Clinic_03_Fixed` | Clinic 03 fixed: the test id locator. |
 | `Clinic/Solutions/TC_Clinic_04_Fixed` | Clinic 04 fixed: verify the text, not just presence. |
 | `Clinic/Solutions/TC_Clinic_05_Fixed` | Clinic 05 fixed: wait until clickable (asserted), then wait for the badge. Reset lab data first. |
+| `Mobile/TC_MB_Login` | Slide 7: the first mobile test. Clean install every run (startApplication ..., true). Call it with closeApp = false to stay logged in. |
+| `Mobile/TC_MB_Locators` | Slide 6: which locator survives a release. Clean: all four found. Preset Mobile: login redesign: only btn_login (accessibility ID). |
+| `Mobile/TC_MB_Add_To_Cart` | Slide 8, all fixes in: reads the badge first (the cart lives on the server), scrolls to the off-screen Webcam row, waits for the badge to go up by one. |
+| `Mobile/TC_MB_Checkout` | Module 4: cart, checkout with reference TEST-001, confirmation, status Paid, and the same total as the cart. Preset Clean. |
+| `Lab/TC_MB_Lab` | Module 4 lab reference solution. Preset "Mobile lab": 5 s start, 3 s product list, location prompt, cart kept. Ends with the cross-layer check: the order placed on the phone is in GET /orders?status=paid. |
+| `API/TC_API_Orders` | Slides 11 and 12: status code, a field, the schema and the business rule. Needs a paid order (run Web/TC_Checkout first). Preset API field renamed: the status passes, the schema check fails. |
+| `API/TC_API_Chain` | Slide 13: create 201, read 200, update 200, delete 204 in finally, so a failure in the middle leaves no order behind. |
+| `API/TC_API_Negative` | Slide 14: one block per row, each checks the status AND the error field. Creates its own order for the 403 row and deletes it at the end. includeExpired = true adds the expired-token row (preset Short-lived API tokens, waits 35 s). |
+| `Data/TC_Login_Data` | Slides 15 and 16: one login test, many inputs. Bound to DF_User_Login in Web/TS_Web_Login_Data (paid), or looped by TC_Login_Data_Wrapper (free). |
+| `Data/TC_Login_Data_Wrapper` | Slide 16, free-edition fallback: reads DF_User_Login and calls Data/TC_Login_Data once per row. |
 
 ## Suites
 
 - `Web/TS_Web_Smoke`
 - `Web/TS_Web_Regression`
+- `Web/TS_Web_Login_Data`
+- `Web/TS_Web_Lab_Data`
+- `API/TS_API`
+- `Mobile/TS_Mobile`
 
 Suites sit in one folder per platform. `Web/TS_Web_Smoke` (and, from Day 2, `API/TS_API`) is the CI gate: a thin happy path that finishes in minutes. Regression runs before a release.
 

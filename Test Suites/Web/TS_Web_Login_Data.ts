@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>Slide 16: Data/TC_Login_Data bound to DF_User_Login, one iteration per row (paid edition). Preset Clean with account lock off.</description>
+   <name>TS_Web_Login_Data</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <maxConcurrentInstances>1</maxConcurrentInstances>
+   <numberOfRerun>0</numberOfRerun>
+   <orchestration>CLASSIC</orchestration>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>f7cffa3c-4e9e-5136-92fe-382ae4a2cbba</testSuiteGuid>
+   <testCaseLink>
+      <guid>92e80e62-865c-5a94-a360-09125f144ac7</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Data/TC_Login_Data</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>86bd4d79-8a97-572b-8d1c-1a5aac9e8964</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/DF_User_Login</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>86bd4d79-8a97-572b-8d1c-1a5aac9e8964</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>bd5c4e32-d95a-590e-a2ca-76239c70689b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>86bd4d79-8a97-572b-8d1c-1a5aac9e8964</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>ec50c76c-04f3-5937-ab77-5aa11d11c062</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>86bd4d79-8a97-572b-8d1c-1a5aac9e8964</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>message</value>
+         <variableId>fbd8e1ba-096a-5b1f-af07-3c6b94d8c2c9</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>86bd4d79-8a97-572b-8d1c-1a5aac9e8964</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>positive</value>
+         <variableId>b6c8effa-1deb-51f0-bc28-f01e1f0d9bf0</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

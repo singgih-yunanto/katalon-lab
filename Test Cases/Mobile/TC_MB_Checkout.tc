@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Module 4: cart, checkout with reference TEST-001, confirmation, status Paid, and the same total as the cart. Preset Clean.</description>
+   <name>TC_MB_Checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cbdd4d02-66a1-570d-b2bc-f12a93ce8a7a</testCaseGuid>
+</TestCaseEntity>

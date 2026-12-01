@@ -25,4 +25,25 @@
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Demo Shop API</description>
+      <initValue>'http://localhost:8080/api'</initValue>
+      <name>baseApi</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Filled by Common/CM_API_Token</description>
+      <initValue>''</initValue>
+      <name>token</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Where the Mobile Setup Guide puts the APK</description>
+      <initValue>'C:\\Training\\demo-shop.apk'</initValue>
+      <name>appPath</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
 </GlobalVariableEntities>

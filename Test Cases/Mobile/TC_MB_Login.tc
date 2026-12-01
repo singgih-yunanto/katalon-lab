@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 7: the first mobile test. Clean install every run (startApplication ..., true). Call it with closeApp = false to stay logged in.</description>
+   <name>TC_MB_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d8214605-003c-5750-85d9-ed326ea9de4d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>76ebb12e-493f-5aa2-a05f-feba304ac9c5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>76ebb12e-493f-5aa2-a05f-feba304ac9c5</id>
+      <masked>false</masked>
+      <name>closeApp</name>
+   </variable>
+</TestCaseEntity>

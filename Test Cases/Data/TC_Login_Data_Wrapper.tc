@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 16, free-edition fallback: reads DF_User_Login and calls Data/TC_Login_Data once per row.</description>
+   <name>TC_Login_Data_Wrapper</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fddd706-a3e2-56b1-b4a1-6c81a2c31f8e</testCaseGuid>
+</TestCaseEntity>
