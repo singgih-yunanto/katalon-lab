@@ -68,11 +68,11 @@ try {
 
     WS.verifyElementPropertyValue(resp, 'code', 'not_found')
 
-    // 6. expired token (preset Short-lived API tokens). The one fixed wait in the project: the token has to age.
+    // 6. expired token (preset Short-lived API tokens). allowed-delay: the token has to age, the one fixed wait in the project
     if (includeExpired) {
         WebUI.callTestCase(findTestCase('Common/CM_API_Token'), [:], FailureHandling.STOP_ON_FAILURE)
 
-        WebUI.delay(35)
+        WebUI.delay(35) // allowed-delay: the token has to age past its 30 s lifetime
 
         resp = WS.sendRequest(findTestObject('API/Orders/GET_Order', [('orderId') : orderId]))
 

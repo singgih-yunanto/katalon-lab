@@ -1,0 +1,117 @@
+# Day 3, CI: every pull request to main is checked before it can be merged.
+#
+#   project-check  always runs, no license: the project itself is sound (case-sensitive paths, no
+#                  absolute paths, no fixed delays, no secrets). Required by the "protect main" ruleset.
+#   katalon-smoke  runs the smoke suites with Katalon Runtime Engine on a Windows runner, against a
+#                  Demo Shop started on the runner. Needs the repository secret KATALON_API_KEY
+#                  (Katalon Platform > API keys; a KRE license or trial). Without it, the job says so and stops.
+#
+# The four stages from slide 7: Checkout -> Run -> Publish -> Gate (a red check blocks Merge).
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  project-check:
+    name: project-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the Katalon project
+        # Linux is case-sensitive: a path that works on a Windows laptop can fail here.
+        run: python tools/ci/check_project.py .
+
+  katalon-smoke:
+    name: katalon-smoke
+    needs: project-check
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      checks: write          # test results as a check with annotations
+    env:
+      HAS_KEY: ${{ secrets.KATALON_API_KEY != '' }}
+    steps:
+      - name: No Katalon API key
+        if: env.HAS_KEY != 'true'
+        run: echo "::notice title=katalon-smoke skipped::Add the repository secret KATALON_API_KEY (a Katalon Runtime Engine license or trial) to run the Katalon suites."
+
+      # 1. Checkout
+      - name: Checkout
+        if: env.HAS_KEY == 'true'
+        uses: actions/checkout@v4
+
+      - name: Start Demo Shop on the runner
+        if: env.HAS_KEY == 'true'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP 'demo-shop'
+          gh release download lab-apps --repo ${{ github.repository }} --pattern demo-shop.zip --dir $env:RUNNER_TEMP
+          Expand-Archive (Join-Path $env:RUNNER_TEMP 'demo-shop.zip') $dir
+          Start-Process (Join-Path $dir 'demo-shop.exe') -ArgumentList '-no-browser' -WorkingDirectory $dir
+          $ok = $false
+          for ($i = 0; $i -lt 30 -and -not $ok; $i++) {
+            try { Invoke-RestMethod http://127.0.0.1:8080/api/health | Out-Null; $ok = $true } catch { Start-Sleep 1 }
+          }
+          if (-not $ok) { throw 'Demo Shop did not start on port 8080' }
+          # Lab preset Clean, then Reset lab data: the same start state as in class
+          Invoke-WebRequest -Method Post http://127.0.0.1:8080/lab/preset -Body @{ preset = 'clean' } -UseBasicParsing | Out-Null
+          Invoke-WebRequest -Method Post http://127.0.0.1:8080/lab/reset -UseBasicParsing | Out-Null
+          Invoke-RestMethod http://127.0.0.1:8080/api/health | ConvertTo-Json
+
+      # 2. Run: web smoke first (its checkout leaves the paid order the API suite reads)
+      - name: Run Web/TS_Web_Smoke
+        if: env.HAS_KEY == 'true'
+        uses: katalon-studio/katalon-studio-github-action@v4.0
+        with:
+          version: '11.7.0'
+          projectPath: '${{ github.workspace }}'
+          args: '-noSplash -retry=0 -testSuitePath="Test Suites/Web/TS_Web_Smoke" -browserType="Chrome (headless)" -executionProfile="default" -apiKey=${{ secrets.KATALON_API_KEY }} -g_baseUrl=http://127.0.0.1:8080 -g_baseApi=http://127.0.0.1:8080/api --config -webui.autoUpdateDrivers=true'
+
+      - name: Run API/TS_API
+        if: env.HAS_KEY == 'true' && !cancelled()
+        uses: katalon-studio/katalon-studio-github-action@v4.0
+        with:
+          version: '11.7.0'
+          projectPath: '${{ github.workspace }}'
+          args: '-noSplash -retry=0 -testSuitePath="Test Suites/API/TS_API" -executionProfile="default" -apiKey=${{ secrets.KATALON_API_KEY }} -g_baseUrl=http://127.0.0.1:8080 -g_baseApi=http://127.0.0.1:8080/api'
+
+      # 3. Publish: the full reports as a download, the results as a check with annotations
+      - name: Upload the Katalon reports
+        if: always() && env.HAS_KEY == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: katalon-reports
+          path: Reports/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Publish test results
+        if: always() && env.HAS_KEY == 'true'
+        uses: mikepenz/action-junit-report@v5
+        with:
+          report_paths: 'Reports/**/JUnit_Report.xml'
+          check_name: 'Katalon smoke results'
+          require_tests: true
+
+      # 4. Gate: a failed step above makes this job red, and the ruleset blocks Merge.

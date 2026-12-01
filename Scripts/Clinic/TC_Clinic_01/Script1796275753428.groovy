@@ -22,7 +22,7 @@ WebUI.callTestCase(findTestCase('Common/CM_Login'), [:], FailureHandling.STOP_ON
 
 WebUI.navigateToUrl(GlobalVariable.baseUrl + '/search?q=laptop')
 
-WebUI.delay(3)
+WebUI.delay(3) // allowed-delay: Clinic 01 is broken on purpose
 
 WebUI.click(findTestObject('Web/Search/btn_add'))
 
