@@ -94,7 +94,7 @@ jobs:
         with:
           version: '11.7.0'
           projectPath: '${{ github.workspace }}'
-          args: '-noSplash -retry=0 -testSuitePath="Test Suites/API/TS_API" -executionProfile="default" -apiKey=${{ secrets.KATALON_API_KEY }} -g_baseUrl=http://127.0.0.1:8080 -g_baseApi=http://127.0.0.1:8080/api'
+          args: '-noSplash -retry=0 -testSuitePath="Test Suites/API/TS_API" -browserType="Chrome (headless)" -executionProfile="default" -apiKey=${{ secrets.KATALON_API_KEY }} -g_baseUrl=http://127.0.0.1:8080 -g_baseApi=http://127.0.0.1:8080/api'
 
       # 3. Publish: the full reports as a download, the results as a check with annotations
       - name: Upload the Katalon reports
