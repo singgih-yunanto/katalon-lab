@@ -44,6 +44,11 @@ jobs:
     needs: project-check
     runs-on: windows-latest
     timeout-minutes: 30
+    # One KRE session on the course licence: runs from different pull requests wait for each other
+    # instead of failing to get a licence.
+    concurrency:
+      group: katalon-kre-session
+      cancel-in-progress: false
     permissions:
       contents: read
       checks: write          # test results as a check with annotations
