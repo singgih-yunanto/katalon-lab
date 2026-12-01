@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Searches for ${term} from the home page and waits for the results. Closes the promo panel if it appears. Call it after CM_Login.</description>
+   <name>CM_Search</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>65429fb9-1552-5281-abeb-dbe40cefbed7</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fe0cc6ec-246d-508a-bd96-15279e2ff771</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'laptop'</defaultValue>
+      <description></description>
+      <id>fe0cc6ec-246d-508a-bd96-15279e2ff771</id>
+      <masked>false</masked>
+      <name>term</name>
+   </variable>
+</TestCaseEntity>

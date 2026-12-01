@@ -1,0 +1,77 @@
+# katalon-lab
+
+Reference Katalon Studio 11.7.0 project for the course *Katalon Studio for Test Automation* (3-day Core Skills), at the end of Day 1 (web).
+It runs against **Demo Shop 1.2.0** (`demo-shop.exe`, `http://localhost:8080`) and, from Day 2, the Demo Shop Android app
+(`C:\Training\demo-shop.apk`) on an emulator.
+
+## Before you run anything
+
+1. Start `demo-shop.exe`. Open `http://localhost:8080/lab/toggles`, apply preset **Clean**, then **Reset lab data**.
+2. Day 2 mobile tests: start the emulator (`adb devices` shows it) and set the Appium directory in Katalon
+   (*Mobile Setup Guide*).
+3. Each test's description names the preset it needs. Tests under `Web/Demos/` and `Clinic/` are meant to fail
+   under their preset: that is the lesson.
+
+## Layout
+
+| Folder | What's in it |
+|---|---|
+| `Object Repository/` | One folder per platform: `Web/` by page (test ids, except the slide 14 and 21 demos), `Mobile/` by screen (accessibility IDs), `API/` request objects by resource |
+| `Test Cases/Common/` | `CM_` callable steps: login, search, add to cart, API token |
+| `Test Cases/Web/`, `Mobile/`, `API/`, `Data/` | One folder per platform; `TC_MB_` mobile, `TC_API_` API |
+| `Test Suites/Web/`, `Mobile/`, `API/` | One folder per platform; `TS_Web_` web suites |
+| `Test Cases/Lab/`, `Clinic/` | Lab reference solutions and the Day 1 troubleshooting clinic |
+| `Data Files/`, `Data/` | `DF_` data files and their CSV files (relative paths, so a clone works anywhere) |
+| `Keywords/common/Auth.groovy` | `common.Auth.loginAs`, the slide 17 custom keyword |
+| `Profiles/default` | `baseUrl`, `username`, `password` (encrypted), and from Day 2 `baseApi`, `token`, `appPath` |
+
+## Test cases
+
+| Test case | What it shows |
+|---|---|
+| `Common/CM_Login` | Opens the browser and logs in. With waitForHome = true (the default) it ends when the welcome label is visible; negative tests pass false and check the error themselves. |
+| `Common/CM_Search` | Searches for ${term} from the home page and waits for the results. Closes the promo panel if it appears. Call it after CM_Login. |
+| `Common/CM_Add_First_Item` | Adds the first laptop to the cart and waits until the request has finished. Call it after CM_Login. |
+| `Web/TC_Login` | Slides 9 to 11: log in and check the welcome text and the URL. Preset Clean. |
+| `Web/TC_Login_Wrong_Pass` | Wrong password shows the error. Preset Clean (with account lock off). |
+| `Web/TC_Login_Locked` | locked_user is always locked. Preset Clean. |
+| `Web/TC_Search` | Slides 15 and 17: built-in checks, one value against an expected value. Slide 17: breakpoint on the verifyElementText row. |
+| `Web/TC_Add_To_Cart` | Slide 16: loop over a parameterized object. Reads the badge first and expects ${numOfItems} more, so leftover items don't break it. "laptop" has 6 results. |
+| `Web/TC_Cart_Total` | Slide 15: a Groovy rule across several values: cart total = sum of the line amounts. Adds two items itself. Fails with preset Wrong cart total. |
+| `Web/TC_Remove_Item` | Slide 19: the JavaScript confirm on Remove. Preset Clean. |
+| `Web/TC_Checkout` | Slides 19 and 20: payment iFrame (switch out in finally), shadow DOM date picker, Pay, confirmation, and the order recorded as Paid. Preset Clean. |
+| `Web/TC_Invoice_Window` | Slide 19 (if time): a new window. Needs at least one order (run Web/TC_Checkout first). |
+| `Web/Demos/TC_Recorded` | Slide 12, after cleanup: renamed objects, stray click removed, a verification added. Reset lab data first (expects 1). |
+| `Web/Demos/TC_Login_AbsPath` | Slide 14: absolute path. Breaks with presets "Absolute path, not found" and "Absolute path, wrong element". |
+| `Web/Demos/TC_Login_ByClass` | Slide 14: styling class. With preset "Ambiguous class" it clicks Register. |
+| `Web/Demos/TC_Login_Label` | Slide 14: relative to the label. Passes under every slide 14 preset. |
+| `Web/Demos/TC_Waits` | Slide 18: wait for ready before you act, and for the result after. Preset "Waits demo"; Reset lab data before every run. |
+| `Web/Demos/TC_Login_Spy` | Slide 21: the Spy object with Smart XPath alternatives. Preset "Release 2.0 ids", self-healing on (paid). |
+| `Lab/TC_Lab_Scenario` | Day 1 slide 22 reference solution. Preset "Lab scenario". Literal values, as built on Day 1; refactored on Day 2. |
+| `Clinic/TC_Clinic_01` | Clinic 01, passes about half the time (preset "Clinic 01: flaky"). Broken on purpose: fixed delay. |
+| `Clinic/TC_Clinic_02` | Clinic 02, not clickable (preset "Clinic 02: not clickable"). The overlay never clears: an app defect. |
+| `Clinic/TC_Clinic_03` | Clinic 03, wrong element (preset "Clinic 03: wrong element"). Broken on purpose: styling class. |
+| `Clinic/TC_Clinic_04` | Clinic 04, green but wrong (preset "Clinic 04: green but wrong"). Broken on purpose: presence check only. |
+| `Clinic/TC_Clinic_05` | Clinic 05, Loading price... (preset "Clinic 05: Loading price..."). Broken on purpose: no wait for clickable or for the badge. |
+| `Clinic/Solutions/TC_Clinic_01_Fixed` | Clinic 01 fixed: explicit waits, asserted. |
+| `Clinic/Solutions/TC_Clinic_03_Fixed` | Clinic 03 fixed: the test id locator. |
+| `Clinic/Solutions/TC_Clinic_04_Fixed` | Clinic 04 fixed: verify the text, not just presence. |
+| `Clinic/Solutions/TC_Clinic_05_Fixed` | Clinic 05 fixed: wait until clickable (asserted), then wait for the badge. Reset lab data first. |
+
+## Suites
+
+- `Web/TS_Web_Smoke`
+- `Web/TS_Web_Regression`
+
+Suites sit in one folder per platform. `Web/TS_Web_Smoke` (and, from Day 2, `API/TS_API`) is the CI gate: a thin happy path that finishes in minutes. Regression runs before a release.
+
+## Conventions
+
+- Object names: `txt_` input, `btn_` button, `lbl_` text, `lnk_` link, `lst_` list, `pnl_` panel, `frm_` frame, `sh_` shadow host.
+  `_is` objects take a parameter (`${count}`, `${name}`).
+- No fixed delays. Wait for ready before you act and for the result after. The only `delay` is the expired-token row in
+  `API/TC_API_Negative`, where waiting is the test.
+- No secrets in Git: the profile holds the lab account only. In CI, pass real values with `-g_<variable>=` from a credential.
+
+This project is generated by `tools/gen_katalon_lab.py` in the course folder. Rerunning it rewrites the folders listed at
+the top of that script.

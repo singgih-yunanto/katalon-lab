@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Day 1 slide 22 reference solution. Preset "Lab scenario". Literal values, as built on Day 1; refactored on Day 2.</description>
+   <name>TC_Lab_Scenario</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8fa738ff-311a-53c9-babd-10597ff9169c</testCaseGuid>
+</TestCaseEntity>

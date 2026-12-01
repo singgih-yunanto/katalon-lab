@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 19: the JavaScript confirm on Remove. Preset Clean.</description>
+   <name>TC_Remove_Item</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0994b027-8c87-56d3-b877-acbaae13a262</testCaseGuid>
+</TestCaseEntity>

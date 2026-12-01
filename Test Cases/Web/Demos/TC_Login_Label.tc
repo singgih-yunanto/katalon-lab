@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 14: relative to the label. Passes under every slide 14 preset.</description>
+   <name>TC_Login_Label</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56e482b9-fbf4-541b-af7f-03e134054781</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 03, wrong element (preset "Clinic 03: wrong element"). Broken on purpose: styling class.</description>
+   <name>TC_Clinic_03</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d51efb1-3f13-5631-ba89-335183948d5f</testCaseGuid>
+</TestCaseEntity>

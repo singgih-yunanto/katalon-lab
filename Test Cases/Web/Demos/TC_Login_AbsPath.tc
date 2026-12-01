@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 14: absolute path. Breaks with presets "Absolute path, not found" and "Absolute path, wrong element".</description>
+   <name>TC_Login_AbsPath</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b616573c-777c-527d-89c9-f62d60380545</testCaseGuid>
+</TestCaseEntity>

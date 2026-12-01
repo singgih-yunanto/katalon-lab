@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 01, passes about half the time (preset "Clinic 01: flaky"). Broken on purpose: fixed delay.</description>
+   <name>TC_Clinic_01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed7b7a99-a214-5bd7-9b5c-a7942259b745</testCaseGuid>
+</TestCaseEntity>

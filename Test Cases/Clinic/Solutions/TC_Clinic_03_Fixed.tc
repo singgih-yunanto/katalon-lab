@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 03 fixed: the test id locator.</description>
+   <name>TC_Clinic_03_Fixed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ab77dfba-1c89-5d0c-946e-b2c6315697fb</testCaseGuid>
+</TestCaseEntity>

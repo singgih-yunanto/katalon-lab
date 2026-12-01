@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slides 9 to 11: log in and check the welcome text and the URL. Preset Clean.</description>
+   <name>TC_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ad7c11e1-b828-5241-9f8f-4653328c71f6</testCaseGuid>
+</TestCaseEntity>

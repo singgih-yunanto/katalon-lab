@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 19 (if time): a new window. Needs at least one order (run Web/TC_Checkout first).</description>
+   <name>TC_Invoice_Window</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fe3da61-5f87-5972-9ecb-3e1767ef0186</testCaseGuid>
+</TestCaseEntity>

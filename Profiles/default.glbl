@@ -4,4 +4,25 @@
    <name>default</name>
    <tag></tag>
    <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Demo Shop web. In CI: katalonc -g_baseUrl=...</description>
+      <initValue>'http://localhost:8080'</initValue>
+      <name>baseUrl</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Lab account</description>
+      <initValue>'demo_user'</initValue>
+      <name>username</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Lab@2026, Katalon-encrypted. Encrypted is not secret: in CI pass it from a credential with -g_password=...</description>
+      <initValue>'lGd91Iy9Cq9yDDbjFQhrjw=='</initValue>
+      <name>password</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
 </GlobalVariableEntities>

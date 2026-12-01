@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 16: loop over a parameterized object. Reads the badge first and expects ${numOfItems} more, so leftover items don't break it. "laptop" has 6 results.</description>
+   <name>TC_Add_To_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>96cf2084-a527-5dec-9369-c2b4913ebb21</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a5f24db4-ca9f-5bcd-b02c-4f8cf69849fc</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>2</defaultValue>
+      <description></description>
+      <id>a5f24db4-ca9f-5bcd-b02c-4f8cf69849fc</id>
+      <masked>false</masked>
+      <name>numOfItems</name>
+   </variable>
+</TestCaseEntity>

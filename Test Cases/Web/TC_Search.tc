@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slides 15 and 17: built-in checks, one value against an expected value. Slide 17: breakpoint on the verifyElementText row.</description>
+   <name>TC_Search</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc072d4f-79e6-58b4-8d89-b48bc1fb2aee</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>locked_user is always locked. Preset Clean.</description>
+   <name>TC_Login_Locked</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c5d516f-ffa2-5d1d-9d38-87ddf1e4bd5f</testCaseGuid>
+</TestCaseEntity>

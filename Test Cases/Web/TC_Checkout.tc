@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slides 19 and 20: payment iFrame (switch out in finally), shadow DOM date picker, Pay, confirmation, and the order recorded as Paid. Preset Clean.</description>
+   <name>TC_Checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>60ea4a42-23f6-5f12-bdcd-37e551774524</testCaseGuid>
+</TestCaseEntity>

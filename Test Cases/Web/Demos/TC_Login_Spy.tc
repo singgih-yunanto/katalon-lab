@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 21: the Spy object with Smart XPath alternatives. Preset "Release 2.0 ids", self-healing on (paid).</description>
+   <name>TC_Login_Spy</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e04b9313-dd8c-5c95-8fa4-f1f1875b42c4</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 02, not clickable (preset "Clinic 02: not clickable"). The overlay never clears: an app defect.</description>
+   <name>TC_Clinic_02</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e5b4ece2-33b7-555e-b3e1-bc576b68ec85</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 12, after cleanup: renamed objects, stray click removed, a verification added. Reset lab data first (expects 1).</description>
+   <name>TC_Recorded</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ced442ec-2aa1-5102-924f-864851003748</testCaseGuid>
+</TestCaseEntity>

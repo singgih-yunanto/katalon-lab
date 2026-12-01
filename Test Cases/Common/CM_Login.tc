@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Opens the browser and logs in. With waitForHome = true (the default) it ends when the welcome label is visible; negative tests pass false and check the error themselves.</description>
+   <name>CM_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4f35f78f-7c40-550e-9b4a-701f571f4c2b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>48bb47f0-ea36-5d3d-950c-a5152900e7ee</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>16aaf778-a036-5c57-bf16-ca4b06592f0b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>713ed01e-1b7b-52a9-b55a-8e24cd06f131</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>GlobalVariable.username</defaultValue>
+      <description></description>
+      <id>48bb47f0-ea36-5d3d-950c-a5152900e7ee</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>GlobalVariable.password</defaultValue>
+      <description></description>
+      <id>16aaf778-a036-5c57-bf16-ca4b06592f0b</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>713ed01e-1b7b-52a9-b55a-8e24cd06f131</id>
+      <masked>false</masked>
+      <name>waitForHome</name>
+   </variable>
+</TestCaseEntity>

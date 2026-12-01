@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 01 fixed: explicit waits, asserted.</description>
+   <name>TC_Clinic_01_Fixed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cbd6d583-0815-51ca-beba-479625181f06</testCaseGuid>
+</TestCaseEntity>

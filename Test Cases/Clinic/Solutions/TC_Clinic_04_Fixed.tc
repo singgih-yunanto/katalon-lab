@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 04 fixed: verify the text, not just presence.</description>
+   <name>TC_Clinic_04_Fixed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>983a6bf5-155b-5a73-980b-162da1e72528</testCaseGuid>
+</TestCaseEntity>

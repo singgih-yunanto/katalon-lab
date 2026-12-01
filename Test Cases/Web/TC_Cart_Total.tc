@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 15: a Groovy rule across several values: cart total = sum of the line amounts. Adds two items itself. Fails with preset Wrong cart total.</description>
+   <name>TC_Cart_Total</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>54834adf-e43a-5f09-971d-897a43f47509</testCaseGuid>
+</TestCaseEntity>

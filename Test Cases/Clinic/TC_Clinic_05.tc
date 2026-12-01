@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 05, Loading price... (preset "Clinic 05: Loading price..."). Broken on purpose: no wait for clickable or for the badge.</description>
+   <name>TC_Clinic_05</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>947ffe0d-b2c8-5f01-b552-9dfd628f0bb4</testCaseGuid>
+</TestCaseEntity>

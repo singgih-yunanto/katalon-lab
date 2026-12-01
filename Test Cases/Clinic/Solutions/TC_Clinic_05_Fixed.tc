@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 05 fixed: wait until clickable (asserted), then wait for the badge. Reset lab data first.</description>
+   <name>TC_Clinic_05_Fixed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>358711da-ffe1-553a-b6fa-d152f16fb43a</testCaseGuid>
+</TestCaseEntity>

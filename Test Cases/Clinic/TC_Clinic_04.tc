@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Clinic 04, green but wrong (preset "Clinic 04: green but wrong"). Broken on purpose: presence check only.</description>
+   <name>TC_Clinic_04</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>54b06fed-1b63-572f-a020-95f12e89afcb</testCaseGuid>
+</TestCaseEntity>

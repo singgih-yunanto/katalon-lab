@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 18: wait for ready before you act, and for the result after. Preset "Waits demo"; Reset lab data before every run.</description>
+   <name>TC_Waits</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f208249e-c56d-5d31-927e-cadb3671c313</testCaseGuid>
+</TestCaseEntity>

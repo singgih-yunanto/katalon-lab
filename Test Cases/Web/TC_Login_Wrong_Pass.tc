@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Wrong password shows the error. Preset Clean (with account lock off).</description>
+   <name>TC_Login_Wrong_Pass</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8305d0df-9ba3-5344-9b28-c58e8e5416a1</testCaseGuid>
+</TestCaseEntity>

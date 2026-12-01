@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Slide 14: styling class. With preset "Ambiguous class" it clicks Register.</description>
+   <name>TC_Login_ByClass</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6b96787d-3654-5f2a-b987-ae8565056e30</testCaseGuid>
+</TestCaseEntity>

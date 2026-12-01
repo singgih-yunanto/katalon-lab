@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Adds the first laptop to the cart and waits until the request has finished. Call it after CM_Login.</description>
+   <name>CM_Add_First_Item</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c778979e-ecb2-5e19-b9f9-ee251f6c9f3c</testCaseGuid>
+</TestCaseEntity>
