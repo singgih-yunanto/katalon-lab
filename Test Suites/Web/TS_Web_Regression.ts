@@ -42,6 +42,13 @@
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
+      <guid>c6145271-1bc3-4b77-a786-90182c9c412e</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Web/TC_Search_Mouse</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
       <guid>9a5d5e6d-41c1-5f8b-8a30-d931e5a4f374</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
