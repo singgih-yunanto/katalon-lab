@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Login_Empty</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Singgih Yunanto</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Singgih Yunanto</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>cb110e8e-25d4-49d5-a781-61139054ca9b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>cb110e8e-25d4-49d5-a781-61139054ca9b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e3729057-c7a7-4e09-b071-ed97d7690ed6</testCaseGuid>
+</TestCaseEntity>
