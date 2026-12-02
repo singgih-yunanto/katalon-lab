@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Search_Mouse</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Fauzan Zian</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Fauzan Zian</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f175ba95-f542-48eb-906e-474543317772</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f175ba95-f542-48eb-906e-474543317772</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>967d5557-b8a3-41cc-8a6a-8b4cd6335432</testCaseGuid>
+</TestCaseEntity>
