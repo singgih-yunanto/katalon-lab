@@ -35,6 +35,13 @@
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
+      <guid>fabc0b93-e742-41e2-90af-32001daf7244</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Web/TC_Login_Empty</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
       <guid>57d7a68d-7f46-55d8-88b2-4e306ca706e7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
